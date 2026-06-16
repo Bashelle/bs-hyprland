@@ -1,7 +1,7 @@
 -- See: https://wiki.hypr.land/Configuring/Basics/Variables/#general
 
 -- Colors are generated with matugen
-local hasColors, colors = pcall(require, "colors")
+local hasColors, colors = pcall(dofile, os.getenv("HOME").."/.config/bashelle/matugen/colors/hypr/colors.lua")
 
 -- Appearance
 hl.config({
